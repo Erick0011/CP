@@ -1,0 +1,1 @@
+{"name":"Local: teste","url":"/home/vegapunk/Documents/CP-main/teste.cpp","tests":[{"id":1793030578898,"input":"07 04 2006\n03 01 2026","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vegapunk/Documents/CP-main/teste.cpp","group":"local","local":true}
