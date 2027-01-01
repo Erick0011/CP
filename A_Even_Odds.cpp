@@ -28,25 +28,13 @@ int main()
 {
     INVICTUS;
 
-    int n, k;
+    ll n, k;
     cin >> n >> k;
 
-    vi par, imp, ls;
-    for (int i = 1; i <= n; i++)
-    {
-        (i % 2 == 0 ? par.pb(i) : imp.pb(i));
-    }
+    ll m = (n + 1) / 2;
 
-    for (int i = 0; i < sz(imp); i++)
-    {
-        ls.pb(imp[i]);
-    }
-
-    for (int i = 0; i < sz(par); i++)
-    {
-        ls.pb(par[i]);
-    }
-
-    for (auto l : ls)
-        cout << l << " ";
+    if (k <= m)
+        cout << 2 * k - 1 << "\n";
+    else
+        cout << 2 * (k - m) << "\n";
 }
